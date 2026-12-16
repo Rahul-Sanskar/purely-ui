@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="44%" cy="32%" r="76%">
+      <stop offset="0%" stop-color="#F7EFE8"/>
+      <stop offset="60%" stop-color="#EDE0D5"/>
+      <stop offset="100%" stop-color="#E1CEC0"/>
+    </radialGradient>
+    <linearGradient id="tubeG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F2C0B3"/>
+      <stop offset="32%" stop-color="#FBE0D8"/>
+      <stop offset="72%" stop-color="#E5A294"/>
+      <stop offset="100%" stop-color="#CE8173"/>
+    </linearGradient>
+    <linearGradient id="serumG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EFC2BA"/>
+      <stop offset="38%" stop-color="#FAE5E0"/>
+      <stop offset="100%" stop-color="#D49187"/>
+    </linearGradient>
+    <linearGradient id="goldCap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D8AF72"/>
+      <stop offset="45%" stop-color="#F6E3C3"/>
+      <stop offset="100%" stop-color="#AD8145"/>
+    </linearGradient>
+    <filter id="shadowS" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="332" cy="642" rx="140" ry="26" fill="#7D5C51" opacity="0.22" filter="url(#shadowS)"/>
+  <ellipse cx="516" cy="640" rx="96" ry="22" fill="#7D5C51" opacity="0.22" filter="url(#shadowS)"/>
+  <!-- Hydrating Shave Gel Tube -->
+  <g transform="translate(230, 152)">
+    <rect x="6" y="0" width="188" height="22" rx="4" fill="#DC9586"/>
+    <path d="M6 22 L194 22 L172 385 C170 402 158 412 140 412 L60 412 C42 412 30 402 28 385 Z" fill="url(#tubeG)"/>
+    <rect x="54" y="408" width="92" height="68" rx="14" fill="#FAF4EE" stroke="#E5D7CC" stroke-width="2"/>
+    <!-- Arch Label -->
+    <path d="M32 178 C32 142 62 124 100 124 C138 124 168 142 168 178 L168 298 C168 306 162 312 154 312 L46 312 C38 312 32 306 32 298 Z" fill="#FFFDF9" opacity="0.94"/>
+    <circle cx="100" cy="192" r="22" fill="#E7F2EB"/>
+    <path d="M100 176 C109 190 109 200 100 208 C91 200 91 190 100 176 Z" fill="#5D8C72"/>
+    <rect x="58" y="238" width="84" height="7" rx="3.5" fill="#E5D0C7"/>
+    <rect x="72" y="254" width="56" height="5" rx="2.5" fill="#EFE0D9"/>
+    <path d="M36 42 L48 370" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.34"/>
+  </g>
+  <!-- After-Shave Soothing Serum Bottle -->
+  <g transform="translate(442, 315)">
+    <rect x="44" y="0" width="52" height="52" rx="12" fill="#FAF4EE"/>
+    <rect x="34" y="44" width="72" height="24" rx="7" fill="url(#goldCap)"/>
+    <rect x="0" y="66" width="140" height="248" rx="32" fill="url(#serumG)"/>
+    <path d="M20 164 C20 138 42 124 70 124 C98 124 120 138 120 164 L120 256 L20 256 Z" fill="#FFFDF9" opacity="0.94"/>
+    <circle cx="70" cy="176" r="15" fill="#FCEBE7"/>
+    <rect x="38" y="206" width="64" height="6" rx="3" fill="#E6D2C9"/>
+    <rect x="48" y="220" width="44" height="4.5" rx="2.25" fill="#EFE0D9"/>
+    <rect x="16" y="88" width="10" height="205" rx="5" fill="#FFFFFF" opacity="0.44"/>
+  </g>
+  <!-- Aloe Slice + Rose Petal -->
+  <g transform="translate(174, 565) rotate(-16)">
+    <path d="M0 38 C28 0 96 0 124 38 C96 74 28 74 0 38 Z" fill="#77A78B"/>
+    <path d="M16 38 C36 14 88 14 108 38 C88 60 36 60 16 38 Z" fill="#CFE7D8" opacity="0.78"/>
+  </g>
+  <path d="M398 614 C416 594 446 598 452 614 C436 628 410 626 398 614 Z" fill="#C9646F" opacity="0.82"/>
+</svg>

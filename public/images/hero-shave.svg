@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF2EE"/>
+      <stop offset="50%" stop-color="#F6E6DF"/>
+      <stop offset="100%" stop-color="#E7CFC6"/>
+    </linearGradient>
+    <linearGradient id="handleG" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F3ACA0"/>
+      <stop offset="50%" stop-color="#E58B7E"/>
+      <stop offset="100%" stop-color="#CC7064"/>
+    </linearGradient>
+    <linearGradient id="tubeG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F9CEC3"/>
+      <stop offset="35%" stop-color="#FDE3DC"/>
+      <stop offset="100%" stop-color="#E19A8D"/>
+    </linearGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="810" fill="url(#heroBg)"/>
+  <g opacity="0.16" fill="#FFFFFF">
+    <polygon points="820,0 960,0 1440,340 1440,440"/>
+    <polygon points="1040,0 1160,0 1440,190 1440,280"/>
+  </g>
+  <ellipse cx="1065" cy="645" rx="310" ry="44" fill="#8C6A60" opacity="0.22" filter="url(#soft)"/>
+  <rect x="780" y="572" width="570" height="68" rx="16" fill="#DFD1C6"/>
+  <rect x="780" y="544" width="570" height="44" rx="16" fill="#F5EDE6"/>
+  <!-- Shaving Gel Tube -->
+  <g transform="translate(1070, 175)">
+    <rect x="6" y="0" width="152" height="18" rx="4" fill="#E8A496"/>
+    <path d="M6 18 L158 18 L140 318 C138 332 128 340 114 340 L50 340 C36 340 26 332 24 318 Z" fill="url(#tubeG)"/>
+    <rect x="44" y="336" width="76" height="54" rx="12" fill="#FCF6F2" stroke="#E8DCD4" stroke-width="2"/>
+    <rect x="24" y="114" width="116" height="136" rx="12" fill="#FFFDFB" opacity="0.92"/>
+    <circle cx="82" cy="166" r="18" fill="#E6F2EB"/>
+    <path d="M82 152 C90 164 90 172 82 180 C74 172 74 164 82 152 Z" fill="#7FAF93"/>
+    <rect x="46" y="200" width="72" height="6" rx="3" fill="#EAD7D1"/>
+  </g>
+  <!-- 5-Blade Razor leaning stylishly -->
+  <g transform="translate(945, 385) rotate(-26)">
+    <path d="M-20 -45 C-24 45 -30 140 -22 200 C-16 226 16 226 22 200 C30 140 24 45 20 -45 Z" fill="url(#handleG)"/>
+    <rect x="-15" y="-76" width="30" height="38" rx="10" fill="#ECE0DA"/>
+    <rect x="-54" y="-146" width="108" height="74" rx="24" fill="#F2B8AE" stroke="#DC998E" stroke-width="2"/>
+    <rect x="-42" y="-136" width="84" height="52" rx="16" fill="#FCF6F4"/>
+    <rect x="-36" y="-132" width="72" height="8" rx="4" fill="#B5D6C3"/>
+    <line x1="-30" y1="-116" x2="30" y2="-116" stroke="#8C7E7B" stroke-width="2.2"/>
+    <line x1="-30" y1="-110" x2="30" y2="-110" stroke="#8C7E7B" stroke-width="2.2"/>
+    <line x1="-30" y1="-104" x2="30" y2="-104" stroke="#8C7E7B" stroke-width="2.2"/>
+    <line x1="-30" y1="-98" x2="30" y2="-98" stroke="#8C7E7B" stroke-width="2.2"/>
+  </g>
+</svg>
